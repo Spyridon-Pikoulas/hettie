@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hettie: a week of meals planned in a minute, for iPhone</title>
+  <meta name="description" content="Your week of meals planned in a minute, pinned to the fridge door by a small hen. A shopping list by aisle, 300 recipes of our own, yours from any link or photo, leftovers and a cooking mode.">
+  <meta name="theme-color" content="#F3EEE9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1D1520" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://hettie.pikoulas.com/">
+  <meta property="og:title" content="Hettie">
+  <meta property="og:description" content="Your week of meals planned in a minute, pinned to the fridge door by a small hen.">
+  <meta property="og:image" content="https://hettie.pikoulas.com/media/icon.jpg">
+  <link rel="icon" href="/media/favicon.png">
+  <link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="/" translate="no" aria-current="page"><img src="/media/favicon.png" alt="" width="32" height="32">Hettie</a>
+    <nav aria-label="Help and policies"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="pitch">
+        <h1>Your week of meals planned in a minute, pinned to the fridge door by a small hen.</h1>
+        <p class="lede">Hettie plans your week of meals in a minute, for the people you cook for, their diets and allergies, the time you have and what is already in your fridge. Swap any dish, move it to another day, and the shopping list follows, merged and sorted by aisle.</p>
+        <div class="get">
+          <p class="store soon">Coming soon to the App Store</p>
+          <p class="note">For iPhone, in English, German, French, Spanish and Italian. The recipes, the list and your first planned week are free.</p>
+        </div>
+      </div>
+
+      <figure class="door" aria-label="A fridge door with a week of dinners on cards, each held up by a magnet, and Hettie, a small enamel hen, beside them">
+        <ol class="week">
+          <li><b>Monday</b>Chickpea and spinach curry<small>35 min</small></li>
+          <li><b>Tuesday</b>Pan-fried salmon with dill potatoes<small>25 min</small></li>
+          <li><b>Wednesday</b>Quick spaghetti bolognese<small>30 min</small></li>
+          <li><b>Thursday</b>Red lentil dal<small>35 min</small></li>
+          <li><b>Friday</b>Chicken and pepper fajitas<small>30 min</small></li>
+          <li><b>Saturday</b>Beef lasagne<small>1 hr 40</small></li>
+          <li><b>Sunday</b>Tomato and basil soup<small>30 min</small></li>
+          <li class="hen" aria-hidden="true"><img src="/media/hettie-hello.webp" alt="" width="480" height="480"></li>
+        </ol>
+      </figure>
+    </section>
+    <script>
+      // The cards go up once the door is on screen: on a phone it starts below the fold.
+      (() => {
+        const hero = document.querySelector('.hero');
+        hero.classList.add('waiting');
+        new IntersectionObserver((seen, watch) => {
+          if (!seen[0].isIntersecting) return;
+          watch.disconnect();
+          hero.classList.remove('waiting');
+        }, { threshold: 0.4 }).observe(hero.querySelector('.door'));
+      })();
+    </script>
+
+    <section class="trip" aria-labelledby="trip">
+      <h2 id="trip">The week, the list, the cooking</h2>
+      <ol class="screens">
+        <li>
+          <img src="/media/shot-01.webp" alt="The week on the fridge door: each day's meals on a card held by a magnet, and Hettie's word on what to cook tonight" width="600" height="1304" loading="lazy">
+          <h3>A week in a minute</h3>
+          <p>For the people you cook for, their diets and allergies and the time you have. Swap any dish, or move it to another day.</p>
+        </li>
+        <li>
+          <img src="/media/shot-02.webp" alt="The shopping list on a notepad, merged across the week's recipes and sorted by aisle" width="600" height="1304" loading="lazy">
+          <h3>One list, by aisle</h3>
+          <p>Every recipe of the week merged into one list, counted the way the shop sells it, and shared with whoever shops.</p>
+        </li>
+        <li>
+          <img src="/media/shot-04.webp" alt="A recipe imported from a link, laid out as an index card with its ingredients and steps" width="600" height="1304" loading="lazy">
+          <h3>Your recipes too</h3>
+          <p>From a link, a photo of a cookbook page or a post shared to Hettie, next to 300 recipes of our own.</p>
+        </li>
+        <li>
+          <img src="/media/shot-06.webp" alt="Cooking mode: one step in large type, the ingredients it uses, and a timer running" width="600" height="1304" loading="lazy">
+          <h3>Step by step</h3>
+          <p>One step at a time in large type, with its ingredients and its timers, and the leftovers into the fridge at the end.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="price" aria-labelledby="price">
+      <h2 id="price">Free, and Pro</h2>
+      <div class="offers">
+        <div class="offer">
+          <h3>Free</h3>
+          <p>Cook from the library and plan by hand for as long as you like.</p>
+          <ul>
+            <li>Every recipe in the library, and the cooking mode</li>
+            <li>Hettie planning your first week</li>
+            <li>Planning by hand, the shopping list and the fridge</li>
+            <li>Five recipes of your own</li>
+          </ul>
+        </div>
+        <div class="offer pro">
+          <h3>Hettie Pro</h3>
+          <p><span class="amount">$5.99</span> a month, or <span class="amount">$29.99</span> a year with a 7-day free trial. The App Store shows the price in your currency before you buy.</p>
+          <ul>
+            <li><b>Hettie planning every week</b> in a minute, and swaps</li>
+            <li><b>Leftovers planned</b> into tomorrow's lunch</li>
+            <li><b>Imports</b> from links, photos and posts, and as many recipes of your own as you like</li>
+            <li><b>Nutrition,</b> weeks ahead and widgets</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes">
+      <div>
+        <h2>Yours alone</h2>
+        <p>No account and no server of ours: your household, weeks and recipes are on your iPhone and nowhere else unless you choose. The only thing that goes out is a recipe page you import, fetched from its website. <a href="/privacy/">The privacy policy</a> says what is kept and where.</p>
+      </div>
+      <div>
+        <h2>Recipes, not dietary advice</h2>
+        <p>Hettie leaves what you tell her out of plans and suggestions, but always check labels for allergens. Nutrition figures are estimates from the ingredients. Hettie does not give medical or dietary advice.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <nav aria-label="More"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="mailto:spyridwn.pd@gmail.com">spyridwn.pd@gmail.com</a></nav>
+    <p>Hettie is made by <a href="https://pikoulas.com/">Spyridon Pikoulas</a>. This site sets no cookies and counts no visits. Recipes written by us. Hettie and the recipe pictures were made with an AI image model and finished by us.</p>
+    <p>Apple, iPhone and App Store are trademarks of Apple Inc.</p>
+  </footer>
+</body>
+</html>
